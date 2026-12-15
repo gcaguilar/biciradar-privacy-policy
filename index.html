@@ -4,51 +4,85 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de Privacidad - BiciRadar</title>
-  <meta name="description" content="Política de Privacidad de la aplicación BiciRadar">
+  <meta name="description" content="Política de Privacidad de la aplicación y la web de BiciRadar">
 </head>
 <body>
   <h1>Política de Privacidad de BiciRadar</h1>
-  <p><strong>Fecha de entrada en vigor:</strong> 20 de marzo de 2026</p>
+  <p><strong>Fecha de entrada en vigor:</strong> 15 de diciembre de 2026</p>
   <p>
     BiciRadar es una aplicación informativa que permite consultar estaciones de bicicleta pública,
     disponibilidad de bicicletas y anclajes, así como visualizar estaciones cercanas en un mapa.
+    Esta política también se aplica al sitio web <a href="https://biciradar.es">biciradar.es</a>,
+    desde el que se presenta la aplicación y se enlazan las tiendas oficiales.
   </p>
   <h2>1. Responsable</h2>
   <p>
-    <strong>Responsable de la aplicación:</strong> Guillermo C. Aguilar<br>
-    <strong>Aplicación:</strong> BiciRadar<br>
+    <strong>Responsable:</strong> Guillermo C. Aguilar<br>
+    <strong>Proyecto:</strong> BiciRadar<br>
     <strong>Correo de contacto:</strong> g98071390@gmail.com
   </p>
-  <h2>2. Información que trata la aplicación</h2>
+  <h2>2. Información que trata la aplicación y la web</h2>
   <p>
     BiciRadar no requiere registro de usuario ni recopila directamente datos personales identificativos
     como nombre, apellidos, correo electrónico, dirección postal o número de teléfono.
   </p>
-  <p>No obstante, para prestar determinadas funcionalidades, la aplicación puede tratar la siguiente información:</p>
+  <p>No obstante, para prestar determinadas funcionalidades, la aplicación y la web pueden tratar la siguiente información:</p>
   <ul>
     <li>
-      <strong>Ubicación del dispositivo:</strong> se utiliza para mostrar estaciones cercanas, ordenar resultados
+      <strong>Ubicación del dispositivo (aplicación):</strong> se utiliza para mostrar estaciones cercanas, ordenar resultados
       por proximidad y facilitar funciones relacionadas con la localización.
     </li>
     <li>
-      <strong>Información técnica de errores y diagnóstico:</strong> cuando está habilitado Firebase Crashlytics,
+      <strong>Información técnica de errores y diagnóstico (aplicación):</strong> cuando está habilitado Firebase Crashlytics,
       este servicio puede procesar información técnica del dispositivo y de la aplicación en caso de fallo,
       con la finalidad de detectar errores, analizarlos y mejorar la estabilidad de la app.
     </li>
     <li>
-      <strong>Información técnica necesaria para mostrar mapas:</strong> Google Maps puede procesar datos técnicos
+      <strong>Información técnica necesaria para mostrar mapas (aplicación):</strong> Google Maps puede procesar datos técnicos
       necesarios para cargar y mostrar mapas dentro de la aplicación, como dirección IP, identificadores técnicos
       del dispositivo o datos de uso relacionados con el servicio.
+    </li>
+    <li>
+      <strong>Analítica opcional de la web (biciradar.es):</strong> solo si aceptas el banner de analítica,
+      usamos <strong>PostHog Cloud EU</strong> (alojado en la Unión Europea) para medir visitas y eventos de uso
+      de forma agregada y mejorar la web. Los eventos pueden incluir la página visitada, idioma, ciudad
+      seleccionada, clics en botones de descarga, ciudades, CTAs, GitHub o preguntas frecuentes y el
+      porcentaje de desplazamiento en la página. PostHog utiliza identificadores seudónimos del navegador
+      (por ejemplo, un identificador de visitante, dispositivo y sesión) almacenados en el almacenamiento
+      local del navegador. No enviamos correos, nombres, teléfonos, contenido de formularios, texto de
+      búsquedas ni URLs con parámetros. No creamos perfiles de persona ni usamos la analítica para
+      publicidad, grabación de sesiones, mapas de calor o autocaptura. PostHog puede recibir tu IP al
+      establecer la conexión y deducir a partir de ella una ubicación aproximada (país y ciudad) para las
+      estadísticas de audiencia; no usamos esa ubicación para identificarte.
+    </li>
+    <li>
+      <strong>Preferencias locales de la web:</strong> tu decisión sobre la analítica se guarda en el
+      almacenamiento local de tu navegador con la clave <code>biciradar:analytics-consent:v1</code> para no
+      volver a preguntarte en cada visita.
+    </li>
+    <li>
+      <strong>Alojamiento y contacto (web):</strong> el sitio está publicado mediante infraestructura de
+      alojamiento y red (por ejemplo, GitHub Pages o un servidor propio/CDN) que puede tratar registros
+      técnicos de la petición, como la IP, para servir la web y protegerla frente a abusos. Si escribes a
+      las direcciones de contacto o soporte, el proveedor de correo tratará tu mensaje y tu dirección para
+      responderte.
     </li>
   </ul>
   <h2>3. Finalidad del tratamiento</h2>
   <p>La información tratada se utiliza exclusivamente para las siguientes finalidades:</p>
   <ul>
-    <li>mostrar estaciones cercanas en función de la ubicación del usuario;</li>
+    <li>mostrar estaciones cercanas en función de la ubicación del usuario en la aplicación;</li>
     <li>visualizar mapas dentro de la aplicación;</li>
-    <li>detectar, diagnosticar y corregir fallos técnicos;</li>
-    <li>mejorar la estabilidad y funcionamiento general de BiciRadar.</li>
+    <li>detectar, diagnosticar y corregir fallos técnicos de la aplicación;</li>
+    <li>medir el uso de la web y mejorarlo, únicamente con tu consentimiento para la analítica opcional;</li>
+    <li>atender consultas y solicitudes de soporte cuando nos escribes;</li>
+    <li>mantener la seguridad y disponibilidad del sitio web.</li>
   </ul>
+  <p>
+    La base legal para la analítica de la web es tu <strong>consentimiento</strong>, que puedes dar, rechazar
+    o retirar en cualquier momento. Si rechazas o retiras el consentimiento, la web funciona exactamente
+    igual y no se envían eventos de uso.
+  </p>
   <h2>4. Uso de la ubicación</h2>
   <p>
     La ubicación solo se utiliza si el usuario concede el permiso correspondiente en su dispositivo.
@@ -59,28 +93,47 @@
   </p>
   <p>
     BiciRadar no utiliza la ubicación para fines publicitarios ni para elaborar perfiles comerciales del usuario.
+    La web no solicita permiso de geolocalización del dispositivo; cuando aceptas la analítica, PostHog puede
+    deducir únicamente una ubicación aproximada (país y ciudad) a partir de la IP de la conexión.
   </p>
   <h2>5. Servicios de terceros</h2>
   <p>
     BiciRadar utiliza servicios de terceros que pueden tratar información conforme a sus propias políticas de privacidad:
   </p>
   <ul>
-    <li><strong>Google Maps Platform</strong>, para mostrar mapas y contenido cartográfico.</li>
-    <li><strong>Firebase Crashlytics</strong>, para el análisis de fallos técnicos y diagnóstico de errores.</li>
+    <li><strong>Google Maps Platform</strong>, para mostrar mapas y contenido cartográfico en la aplicación.</li>
+    <li><strong>Firebase Crashlytics</strong>, para el análisis de fallos técnicos y diagnóstico de errores de la aplicación.</li>
+    <li>
+      <strong>PostHog Cloud EU</strong>, para la analítica opcional de la web si otorgas tu consentimiento.
+      PostHog actúa como encargado del tratamiento y la ingesta y el panel se alojan en la región de la Unión
+      Europea. No se envía ningún dato a PostHog antes de aceptar la analítica.
+    </li>
+    <li>
+      <strong>Proveedor de alojamiento, CDN y correo</strong>, para publicar la web, protegerla y gestionar los
+      mensajes que nos envíes.
+    </li>
   </ul>
   <p>Puedes consultar sus políticas aquí:</p>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     <li><a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
+    <li><a href="https://posthog.com/privacy">PostHog Privacy Policy</a></li>
   </ul>
   <h2>6. Almacenamiento y conservación</h2>
   <p>
     BiciRadar no almacena directamente datos personales del usuario en servidores propios.
   </p>
   <p>
-    En caso de que servicios de terceros como Google Maps o Firebase Crashlytics traten información técnica,
-    dicha información se conservará conforme a los plazos y criterios establecidos por esos proveedores
-    en sus respectivas políticas.
+    En la web, la decisión de consentimiento se guarda en tu navegador. Si aceptas la analítica, PostHog
+    guarda en el almacenamiento local del navegador sus identificadores seudónimos y la información técnica
+    necesaria para las sesiones, y conserva los eventos según la configuración de retención del proyecto de
+    PostHog Cloud EU. Puedes borrar esos datos en cualquier momento retirando el consentimiento desde
+    «Preferencias de analítica» en el pie de página o limpiando el almacenamiento de tu navegador.
+  </p>
+  <p>
+    En caso de que servicios de terceros como Google Maps, Firebase Crashlytics o PostHog Cloud EU traten
+    información técnica, dicha información se conservará conforme a los plazos y criterios establecidos por
+    esos proveedores en sus respectivas políticas y en los contratos aplicables.
   </p>
   <h2>7. Compartición de datos</h2>
   <p>
@@ -90,7 +143,8 @@
   <p>
     Sin perjuicio de lo anterior, determinados datos técnicos pueden ser procesados por los proveedores terceros
     indicados en esta política cuando ello resulte necesario para el funcionamiento de sus servicios integrados
-    en la aplicación.
+    en la aplicación o en la web. PostHog Cloud EU trata los eventos de analítica como encargado del tratamiento
+    únicamente cuando aceptas la analítica.
   </p>
   <h2>8. Menores de edad</h2>
   <p>
@@ -98,27 +152,32 @@
   </p>
   <h2>9. Seguridad</h2>
   <p>
-    Se adoptan medidas razonables para limitar el tratamiento de datos al mínimo necesario para el funcionamiento de la aplicación.
+    Se adoptan medidas razonables para limitar el tratamiento de datos al mínimo necesario para el funcionamiento de la aplicación y la web.
   </p>
   <p>
-    No obstante, cuando intervienen servicios de terceros, el tratamiento de determinada información técnica queda sujeto también
+    En la web, la analítica se carga únicamente tras el consentimiento explícito, con opciones invasivas
+    desactivadas y con una política de seguridad de contenido estricta en el despliegue propio. No obstante,
+    cuando intervienen servicios de terceros, el tratamiento de determinada información técnica queda sujeto también
     a las medidas de seguridad y políticas aplicadas por dichos proveedores.
   </p>
   <h2>10. Derechos del usuario</h2>
   <p>El usuario puede, en cualquier momento:</p>
   <ul>
     <li>revocar el permiso de ubicación desde la configuración de su dispositivo;</li>
-    <li>dejar de utilizar la aplicación;</li>
-    <li>consultar las políticas de privacidad de Google y Firebase para obtener más información sobre el tratamiento realizado por dichos servicios.</li>
+    <li>retirar o volver a otorgar el consentimiento de analítica de la web desde «Preferencias de analítica» en el pie de página;</li>
+    <li>borrar los datos de analítica guardados en su navegador limpiando el almacenamiento local;</li>
+    <li>solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de sus datos;</li>
+    <li>dejar de utilizar la aplicación o la web;</li>
+    <li>consultar las políticas de privacidad de Google, Firebase y PostHog para obtener más información sobre el tratamiento realizado por dichos servicios.</li>
   </ul>
   <p>
-    Si tienes alguna consulta sobre esta política, puedes escribir a:
+    Si tienes alguna consulta sobre esta política o quieres ejercer tus derechos, puedes escribir a:
     <a href="mailto:g98071390@gmail.com">g98071390@gmail.com</a>
   </p>
   <h2>11. Cambios en esta política</h2>
   <p>
     Esta Política de Privacidad podrá actualizarse en cualquier momento para reflejar cambios legales,
-    técnicos o funcionales de la aplicación.
+    técnicos o funcionales de la aplicación o de la web.
   </p>
   <p>
     La versión vigente será siempre la publicada en la página web donde esta política esté disponible.
